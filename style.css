@@ -415,6 +415,42 @@ h2.section-title {
 }
 #btn-reiniciar-quiz:hover { transform: scale(1.05); }
 
+/* ---------- Mensaje de suerte final ---------- */
+.mensaje-suerte {
+  margin-top: 48px;
+  padding: 28px 20px;
+  text-align: center;
+  background: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  border: 3px solid var(--violeta-claro);
+  position: relative;
+  overflow: hidden;
+}
+.mensaje-suerte::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, var(--violeta), var(--rosa), var(--celeste));
+}
+.suerte-titulo {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--gris);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+.suerte-nombres {
+  font-size: clamp(1.3rem, 3.5vw, 1.85rem);
+  font-weight: 800;
+  background: linear-gradient(90deg, var(--violeta), var(--rosa));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 /* ---------- Footer ---------- */
 footer {
   text-align: center;
